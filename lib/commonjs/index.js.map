@@ -1,1 +1,0 @@
-{"version":3,"sources":["index.tsx"],"names":["Jailbreak","NativeModules"],"mappings":";;;;;;;AAAA;;AAKA,MAAM;AAAEA,EAAAA;AAAF,IAAgBC,0BAAtB;eAEeD,S","sourcesContent":["import { NativeModules } from 'react-native';\ntype JailbreakType = {\n  check(): Promise<boolean>;\n};\n\nconst { Jailbreak } = NativeModules;\n\nexport default Jailbreak as JailbreakType;\n"]}
