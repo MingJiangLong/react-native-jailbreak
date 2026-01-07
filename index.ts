@@ -5,7 +5,7 @@ type JailbreakType = {
 
 const { Jailbreak } = NativeModules;
 
-function check() {
+function check(): Promise<boolean> {
   if (Platform.OS === "ios") return Jailbreak.check();
   return Promise.resolve(false)
 }
